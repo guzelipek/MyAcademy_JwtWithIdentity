@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="JwtProject.API/JwtProject.API.csproj" />
+  <Project Path="JwtProject.Web/JwtProject.Web.csproj" Id="4dd1ab1c-026b-45ad-ba13-0e7a4e5144b6" />
+</Solution>

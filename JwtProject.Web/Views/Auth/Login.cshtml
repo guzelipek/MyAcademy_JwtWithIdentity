@@ -1,0 +1,34 @@
+﻿@using JwtProject.Web.DTOs.UserDtos
+@model LoginUserDto
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Login</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <div class="card col-8">
+            <h3 class="card-title text-center">Giriş Formu</h3>
+            <form class="card-body" method="post">
+                <div class="form-group">
+                    <label>Email veya Kullanıcı Adı</label>
+                    <input type="text" class="form-control" asp-for="UserNameOrEmail" required />
+                </div>
+                <br />
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" class="form-control" asp-for="Password" required />
+                </div>
+                <br />
+                <div class="text-danger" asp-validation-summary="ModelOnly"></div>
+                <button class="btn btn-dark">Giriş Yap</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
